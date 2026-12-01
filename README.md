@@ -23,4 +23,4 @@ MyDataS is a comprehensive data engineering tool designed to analyze, refactor, 
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/EnesAytekintr/MyDataS.git](https://github.com/EnesAytekintr/MyDataS.git)
+   git clone https://github.com/EnesAytekintr/MyDataS.git
